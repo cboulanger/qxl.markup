@@ -1,6 +1,6 @@
 # qxl.markup
 
-Write dialogs and forms for qooxdoo 8 as XML files. The library builds normal widgets from them. It needs no change of qooxdoo, uses no web components and has no templates: whatever depends on data stays in JavaScript.
+Write dialogs and forms for [qooxdoo](https://qooxdoo.org) 8 as XML files. The library builds normal widgets from them. It needs no change of qooxdoo, uses no web components and has no templates: whatever depends on data stays in JavaScript.
 
 `UserDialog.xml` contains the widgets:
 
@@ -35,11 +35,11 @@ qx.Class.define("myapp.UserDialog", {
 const values = await new myapp.UserDialog().edit({ name: "Ann", role: "editor" }); // null if the user cancels
 ```
 
-The [demo](demo/source/class/markupdemo) has a dialog with all kinds of fields and a form that is part of a page. Run `qx serve` in `demo/` to see it.
+The [demo](demo/source/class/markupdemo) ([try it](https://cboulanger.github.io/qxl.markup/)) has a dialog with all kinds of fields and a form that is part of a page. Run `qx serve` in `demo/` to see it.
 
 ## Setup
 
-1. Add the directory of this library to `libraries` in `compile.json`.
+1. Clone this repository, or add it to yours with `git submodule add https://github.com/cboulanger/qxl.markup`, and add its directory to `libraries` in `compile.json`.
 2. Install what the compile step needs: `npm install --save-dev @xmldom/xmldom xmllint-wasm`. Otherwise the compiler does it, in `qx_packages/`.
 
 That is all. The library hooks into `qx compile`, `qx serve` and `qx test`, also with `--watch`:
@@ -140,7 +140,7 @@ Editors that know XML schemas can complete elements and attributes with them. Fo
 
 ## Changing the library
 
-`npm test` compiles the demo and tests it in Chromium. It needs `playwright` and `@qooxdoo/framework` in a directory `node_modules` here or above. The library uses `qx.Class.define`, because the official qooxdoo 8 beta has no decorators.
+`npm test` compiles the demo and tests it in Chromium, after `npm install` and `npx playwright install chromium`. `npm run build:pages` builds the [GitHub page](https://cboulanger.github.io/qxl.markup/) in `dist/`. The library uses `qx.Class.define`, because the official qooxdoo 8 beta has no decorators.
 
 | File | Content |
 | --- | --- |

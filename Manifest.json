@@ -4,7 +4,7 @@
     "name": "qxl.markup",
     "summary": "Dialogs and forms from XML files",
     "description": "Builds normal qooxdoo widgets from XML files. The files are checked against a schema that is generated from the widget classes",
-    "homepage": "https://github.com/cboulanger/bibliograph/tree/main/client/libraries/qxl.markup",
+    "homepage": "https://github.com/cboulanger/qxl.markup",
     "license": "MIT",
     "authors": [],
     "version": "0.1.0"

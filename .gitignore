@@ -1,0 +1,8 @@
+node_modules/
+compiled/
+qx_packages/
+dist/
+.DS_Store
+# Generated from XML files with markup. The library has a directory of this name
+**/class/**/markup/
+!source/class/qxl/markup/
