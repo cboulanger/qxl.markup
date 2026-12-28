@@ -97,7 +97,7 @@ construct(roles) {
 }
 ```
 
-**ES6 classes** work too, with `static markup = …`. With a compiler that supports decorators, add `@qx.decorator.Class`.
+**ES6 classes** work too, with `static markup = …`. With a compiler that supports decorators, add `@qx.define.Class`.
 
 **Code that is not compiled** uses the text of an XML file:
 
